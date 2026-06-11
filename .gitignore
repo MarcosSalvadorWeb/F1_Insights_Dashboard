@@ -1,2 +1,14 @@
 ﻿.venv
 __pycache__/
+*.py[cod]
+
+# Bancos de Dados
+Databases/*.db
+Databases/*.sqlite
+
+# Power BI (Evita subir arquivos binários muito grandes se preferir, ou mantenha se o repo for privado)
+BI/*.pbix.bak
+
+# Sistema
+.DS_Store
+.env
